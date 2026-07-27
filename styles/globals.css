@@ -1,0 +1,78 @@
+@import "tailwindcss";
+@import "./theme.css";
+
+@source "../app/**/*.{js,ts,jsx,tsx,mdx}";
+@source "../components/**/*.{js,ts,jsx,tsx,mdx}";
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), system-ui, sans-serif;
+}
+
+.text-gradient-title {
+  background: linear-gradient(
+    180deg,
+    var(--pink-gradient-from) 0%,
+    var(--pink-gradient-to) 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.bg-gradient-pink {
+  background: linear-gradient(
+    135deg,
+    var(--pink-gradient-from) 0%,
+    var(--pink) 50%,
+    var(--pink-dark) 100%
+  );
+}
+
+.shadow-premium {
+  box-shadow: var(--shadow-premium);
+}
+
+.shadow-soft {
+  box-shadow: var(--shadow-soft);
+}
+
+.shadow-trust {
+  box-shadow: var(--shadow-trust);
+}
+@keyframes scrollTestimonials {
+  0% {
+    transform: translateX(0);
+  }
+
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-scroll {
+  width: max-content;
+  animation: scrollTestimonials 25s linear infinite;
+}
+
+.animate-scroll:hover {
+  animation-play-state: paused;
+}
+@keyframes loadingOffer {
+  0% {
+    width: 65%;
+  }
+
+  50% {
+    width: 82%;
+  }
+
+  100% {
+    width: 65%;
+  }
+}
+
+.loading-offer {
+  animation: loadingOffer 2.5s ease-in-out infinite;
+}
