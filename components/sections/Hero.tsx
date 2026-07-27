@@ -6,9 +6,9 @@ import { FloatingWhatsApp } from "@/components/ui/FloatingWhatsApp";
 import { WhatsAppButton } from "@/components/ui/WhatsAppButton";
 
 const features = [
-  { icon: "results" as const, label: "Resultados comprobados" },
-  { icon: "safe" as const, label: "Procedimiento seguro" },
-  { icon: "recovery" as const, label: "Recuperación rápida" },
+  { icon: "results" as const, label: "Resultados naturales" },
+  { icon: "safe" as const, label: "Equipo médico especializado" },
+  { icon: "recovery" as const, label: "Acompañamiento personalizado" },
 ];
 
 export function Hero() {
@@ -26,26 +26,28 @@ export function Hero() {
       <div className="relative mx-auto max-w-7xl">
       <div className="grid items-center gap-8 lg:grid-cols-2 lg:gap-8 xl:gap-10">
           {/* Left column */}
-          <div className="flex flex-col gap-6 lg:gap-7">
-          <div className="space-y-3">
-              <h1 className="text-[clamp(4rem,9vw,6.5rem)] font-extrabold uppercase leading-[0.95] tracking-tight text-gradient-title">
+          <div className="flex flex-col items-center text-center gap-6 lg:items-start lg:text-left lg:gap-7">
+          <div className="space-y-4 flex flex-col items-center lg:items-start">
+          <h1 className="text-[clamp(3.5rem,14vw,6.5rem)] font-extrabold uppercase leading-[0.9] tracking-tight text-gradient-title">
                 Lipo
                 <br />
                 Láser
               </h1>
 
-              <p className="text-base font-semibold uppercase tracking-wide text-foreground md:text-lg">
-                Tu mejor versión.
-                <br />
-                <span className="text-pink">Sin cirugía.</span>
-              </p>
+              <p className="text-center lg:text-left text-base font-semibold uppercase tracking-wide text-foreground md:text-lg">
+  Tu mejor versión.
+  <br />
+  <span className="text-pink">
+    Resultados que inspiran confianza.
+  </span>
+</p>
             </div>
 
-            <p className="max-w-lg text-sm leading-relaxed text-muted md:text-base">
+            <p className="max-w-lg text-center text-sm leading-relaxed text-muted md:text-base lg:text-left">
               Moldea tu figura, elimina grasa localizada y recupera tu confianza.
             </p>
 
-            <div className="flex items-start justify-between gap-4 sm:justify-start sm:gap-10">
+            <div className="flex w-full justify-center gap-5 sm:gap-8 lg:justify-start">
               {features.map((feature) => (
                 <FeatureItem
                   key={feature.label}
