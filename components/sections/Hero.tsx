@@ -1,9 +1,11 @@
+"use client";
 import { BeforeAfterComparison } from "@/components/hero/BeforeAfterComparison";
 import { FeatureItem } from "@/components/hero/FeatureItem";
 import { TrustBar } from "@/components/hero/TrustBar";
 import { Button } from "@/components/ui/Button";
 import { FloatingWhatsApp } from "@/components/ui/FloatingWhatsApp";
 import { WhatsAppButton } from "@/components/ui/WhatsAppButton";
+import { motion } from "framer-motion";
 
 const features = [
   { icon: "results" as const, label: "Resultados naturales" },
@@ -28,11 +30,16 @@ export function Hero() {
           {/* Left column */}
           <div className="flex flex-col items-center text-center gap-6 lg:items-start lg:text-left lg:gap-7">
           <div className="space-y-4 flex flex-col items-center lg:items-start">
-          <h1 className="text-[clamp(3.5rem,14vw,6.5rem)] font-extrabold uppercase leading-[0.9] tracking-tight text-gradient-title">
+          <motion.h1
+  className="text-[clamp(3.5rem,14vw,6.5rem)] font-extrabold uppercase leading-[0.9] tracking-tight text-gradient-title"
+  initial={{ opacity: 0, y: 40 }}
+  animate={{ opacity: 1, y: 0 }}
+  transition={{ duration: 0.8 }}
+>
                 Lipo
                 <br />
                 Láser
-              </h1>
+                </motion.h1>
 
               <p className="text-center lg:text-left text-base font-semibold uppercase tracking-wide text-foreground md:text-lg">
   Tu mejor versión.

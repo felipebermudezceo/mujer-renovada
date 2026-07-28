@@ -34,7 +34,7 @@ const iconSizes = {
 };
 
 export function WhatsAppButton({
-  href = "https://wa.me/573000000000",
+  href = "https://wa.me/573203209356?text=Hola%20%F0%9F%91%8B,%20vi%20la%20p%C3%A1gina%20web%20de%20Mujer%20Renovada%20y%20quiero%20recibir%20informaci%C3%B3n%20sobre%20la%20Lipo%20L%C3%A1ser%20y%20agendar%20mi%20valoraci%C3%B3n.",
   label = "Agendar por WhatsApp",
   className,
   size = "md",
