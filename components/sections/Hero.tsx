@@ -17,7 +17,7 @@ export function Hero() {
   return (
     <section
       id="inicio"
-      className="relative overflow-hidden bg-cream px-6 pb-16 pt-8 lg:px-10 lg:pb-24 lg:pt-10"
+      className="relative overflow-hidden bg-cream px-6 pb-12 pt-6 lg:px-10 lg:pb-24 lg:pt-10"
     >
       {/* Subtle background glow */}
       <div
@@ -28,10 +28,10 @@ export function Hero() {
       <div className="relative mx-auto max-w-7xl">
       <div className="grid items-center gap-8 lg:grid-cols-2 lg:gap-8 xl:gap-10">
           {/* Left column */}
-          <div className="flex flex-col items-center text-center gap-6 lg:items-start lg:text-left lg:gap-7">
+          <div className="flex flex-col items-center text-center gap-5 lg:items-start lg:text-left lg:gap-7">
           <div className="space-y-4 flex flex-col items-center lg:items-start">
           <motion.h1
-  className="text-[clamp(3.5rem,14vw,6.5rem)] font-extrabold uppercase leading-[0.9] tracking-tight text-gradient-title"
+  className="text-[clamp(3rem,12vw,6.5rem)] font-extrabold uppercase leading-[0.9] tracking-tight text-gradient-title"
   initial={{ opacity: 0, y: 40 }}
   animate={{ opacity: 1, y: 0 }}
   transition={{ duration: 0.8 }}
