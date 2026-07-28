@@ -93,11 +93,14 @@ export function Offer() {
                   ))}
                 </div>
   
-                <button
-                  className="mt-8 w-full rounded-full bg-black py-5 text-lg font-bold text-white transition hover:opacity-90"
-                >
-                  QUIERO MI DESCUENTO
-                </button>
+                <a
+  href="https://wa.me/573203209356?text=Hola,%20vi%20la%20promoción%20del%2020%25%20de%20descuento%20para%20la%20Lipo%20Láser%20y%20quiero%20agendar%20mi%20valoración."
+  target="_blank"
+  rel="noopener noreferrer"
+  className="mt-8 flex w-full items-center justify-center rounded-full bg-black py-5 text-lg font-bold text-white transition-all duration-300 hover:bg-[#C56A82] hover:shadow-lg"
+>
+  QUIERO MI DESCUENTO
+</a>
   
               </div>
   
