@@ -30,18 +30,18 @@ export function Highlights() {
       <>
         {/* Barra Rosa */}
         <section className="bg-gradient-to-r from-[#D8688C] via-[#D66B8F] to-[#CF5C84]">
-          <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-8 px-6 py-5">
+        <div className="mx-auto flex max-w-7xl flex-col gap-5 px-6 py-8 sm:grid sm:grid-cols-2 lg:flex lg:flex-row lg:items-center lg:justify-between">
   
             {benefits.map((item) => (
               <div
                 key={item}
-                className="flex items-center gap-3 text-white transition duration-300 hover:scale-105"
+                className="flex items-center gap-3 text-white transition duration-300 hover:scale-105 justify-center sm:justify-start"
               >
-                <div className="h-9 w-9 rounded-full border border-white/40 flex items-center justify-center">
+                <div className="flex h-8 w-8 items-center justify-center rounded-full border border-white/40 text-sm sm:h-9 sm:w-9">
                   ✓
                 </div>
   
-                <span className="font-medium">{item}</span>
+                <span className="text-base font-medium sm:text-lg">{item}</span>
               </div>
             ))}
   
@@ -50,9 +50,9 @@ export function Highlights() {
   
         {/* Estadísticas */}
   
-        <section className="bg-white py-16">
+        <section className="bg-white py-10 md:py-16">
   
-          <div className="mx-auto grid max-w-7xl grid-cols-2 gap-y-12 md:grid-cols-4 px-6">
+        <div className="mx-auto grid max-w-7xl grid-cols-2 gap-8 px-6 md:grid-cols-4">
   
             {stats.map((item, index) => (
   
@@ -64,11 +64,11 @@ export function Highlights() {
                     : ""
                 }`}
               >
-                <h3 className="text-5xl font-extrabold text-[#8D6A16]">
+                <h3 className="text-4xl font-extrabold leading-none text-[#8D6A16] sm:text-5xl">
                   {item.number}
                 </h3>
   
-                <p className="mt-3 text-sm font-semibold tracking-widest text-neutral-700">
+                <p className="mt-2 text-xs font-semibold leading-snug tracking-wide text-neutral-700 sm:mt-3 sm:text-sm sm:tracking-widest">
                   {item.label}
                 </p>
               </div>
