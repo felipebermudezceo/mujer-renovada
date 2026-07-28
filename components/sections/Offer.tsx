@@ -3,9 +3,9 @@ export function Offer() {
       "🩺 Valoración médica especializada",
       "🧪 Exámenes médicos",
       "🥗 Consulta con nutrición",
-      "💊 Medicamentos incluidos",
+      "💊 Control medico",
       "👗 Faja postoperatoria",
-      "❤️ Seguimiento personalizado",
+      "❤️ 10 Masajes Post,
     ];
   
     return (
@@ -40,7 +40,7 @@ export function Offer() {
   </p>
 
   <p className="mt-2 text-5xl font-black text-white">
-    Ahora $3.999.999
+    Ahora $4.800.000
   </p>
 
 </div>
