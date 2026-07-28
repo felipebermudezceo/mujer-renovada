@@ -1,7 +1,6 @@
 export function FloatingWhatsApp() {
   return (
     <a
-  id="whatsapp-floating-button"
   href="https://wa.me/573203209356?text=Hola,%20quiero%20agendar%20mi%20valoración%20para%20Lipo%20Láser."
       target="_blank"
       rel="noopener noreferrer"
