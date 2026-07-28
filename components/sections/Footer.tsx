@@ -50,14 +50,35 @@ export function Footer() {
               </h4>
   
               <div className="mt-6 space-y-3 text-white/70">
-  
-                <p>Instagram</p>
-  
-                <p>Facebook</p>
-  
-                <p>WhatsApp</p>
-  
-              </div>
+
+  <a
+    href="https://www.instagram.com/mujerrenovadaoficial/"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="block transition-colors hover:text-pink"
+  >
+    Instagram
+  </a>
+
+  <a
+    href="https://www.facebook.com/mujerrenovadaoficial"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="block transition-colors hover:text-pink"
+  >
+    Facebook
+  </a>
+
+  <a
+    href="https://wa.me/573203209356"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="block transition-colors hover:text-pink"
+  >
+    WhatsApp
+  </a>
+
+</div>
   
             </div>
   
