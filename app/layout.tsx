@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Montserrat } from "next/font/google";
 import "@/styles/globals.css";
+import { GoogleTagManager } from "@next/third-parties/google";
 
 const montserrat = Montserrat({
   variable: "--font-montserrat",
@@ -22,8 +23,9 @@ export default function RootLayout({
   return (
     <html lang="es">
       <body className={`${montserrat.variable} font-sans antialiased`}>
-        {children}
-      </body>
+  {children}
+  <GoogleTagManager gtmId="GTM-5DNH23PS" />
+</body>
     </html>
   );
 }

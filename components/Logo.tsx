@@ -7,11 +7,11 @@ export function Logo() {
         MUJER
       </span>
 
-      <span className="-mt-1 text-[44px] font-bold leading-none tracking-[-0.03em] text-[#1F1F1F] transition-all duration-300 group-hover:text-[#C56A82]">
+      <span className="-mt-1 text-[34px] sm:text-[44px] font-bold leading-none tracking-[-0.03em] text-[#1F1F1F] transition-all duration-300 group-hover:text-[#C56A82]">
         Renovada
       </span>
 
-      <div className="mt-3 h-[3px] w-28 rounded-full bg-[#C56A82]" />
+      <div className="mt-2 h-[3px] w-20 sm:w-28 rounded-full bg-[#C56A82]" />
     </Link>
   );
 }
