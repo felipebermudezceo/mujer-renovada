@@ -4,7 +4,7 @@ export function Offer() {
       "🧪 Exámenes médicos",
       "🥗 Consulta con nutrición",
       "💊 Control medico",
-      "👗 Faja 2",
+      "👗 Faja Post",
       "❤️ 10 Masajes Post",
     ];
   
